@@ -30,9 +30,9 @@ Get your API key from https://scarnox.com
 
 Plan	Price
 
-🛰️ Bring Your Own Proxy	$0.60 / 1,000 solves
+🛰️ Bring Your Own Proxy	$0.65 / 1,000 solves
 
-🌐 Proxyless	$0.75 / 1,000 solves
+🌐 Proxyless	$0.69 / 1,000 solves
 
 
 
